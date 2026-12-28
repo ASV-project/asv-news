@@ -1,5 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:29:21.608972+00:00",
-  "items": []
+  "updated_at": "2026-12-28T21:29:54.427203+00:00",
+  "items": [
+    {
+      "id": "1587221077321322527",
+      "published_at": "2026-12-28T21:29:53.975000+00:00",
+      "title": "В это время мы еще активно готовили обновление...",
+      "body": "At that time, we were still actively preparing the update...",
+      "author": "Dictates Imperialis"
+    }
+  ]
 }
