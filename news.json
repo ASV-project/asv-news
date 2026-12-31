@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:10:34.356602+00:00",
+  "updated_at": "2026-12-31T16:14:21.975435+00:00",
   "items": [
+    {
+      "id": "1588228831758782485",
+      "published_at": "2026-12-31T16:14:21.356000+00:00",
+      "title": "Congratulations on the release! Поздравляем с релизом!",
+      "body": "Current version: 2.7.1\nАктуальная версия 2.7.1",
+      "author": "Dictates Imperialis"
+    },
     {
       "id": "1587221077321322527",
       "published_at": "2026-12-28T21:29:53.975000+00:00",
